@@ -1,0 +1,28 @@
+{
+  "recipeName": "Spaghetti Carbonara",
+  "instructions": "1. Boil spaghetti. 2. Cook bacon. 3. Mix eggs and cheese. 4. Combine all ingredients.",
+  "ingredientList": {
+    "ingredientList": {
+      "Spaghetti": {
+        "name": "Spaghetti",
+        "amount": 200,
+        "category": "grams"
+      },
+      "Bacon": {
+        "name": "Bacon",
+        "amount": 100,
+        "category": "grams"
+      },
+      "Eggs": {
+        "name": "Eggs",
+        "amount": 2,
+        "category": "units"
+      },
+      "Parmesan Cheese": {
+        "name": "Parmesan Cheese",
+        "amount": 50,
+        "category": "grams"
+      }
+    }
+  }
+}
